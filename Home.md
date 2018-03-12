@@ -33,7 +33,7 @@
 
 #### 실습 1 - JDK 사용
 
-[실습1-1](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex01_Mult/src/Mult.java)
+[실습1-1]()
 
 작업할 폴더 $myFolder를 정한다. 그곳으로 이동하여 HelloJava.java 코드를 작성한다.
 ```
