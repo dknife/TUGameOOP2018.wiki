@@ -72,7 +72,9 @@ public class HelloJava {
 
 #### 강의 노트 
 
-[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/1%EC%9E%A5.pptx)
+[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/1장.pdf)
+
+[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/2장.pdf)
 
 ------------------
 
