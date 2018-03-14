@@ -24,7 +24,15 @@
 ------------------
 
 #### 숙제 1
+이클립스를 설치하고 동작시켜 본다.
 
+-------------------
+
+#### 강의 노트 
+
+[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/1장.pdf)
+
+[강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/2장.pdf)
 
 
 --------------------
@@ -33,7 +41,8 @@
 
 #### 실습 1 - JDK 사용
 
-[실습1-1]()
+[[실습1-1|간단한 자바 코드]]
+
 
 작업할 폴더 $myFolder를 정한다. 그곳으로 이동하여 HelloJava.java 코드를 작성한다.
 ```
@@ -68,13 +77,7 @@ public class HelloJava {
 
 #### 프로그래밍 테스트 
 
--------------------
 
-#### 강의 노트 
-
-[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/1장.pdf)
-
-[강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/2장.pdf)
 
 ------------------
 
