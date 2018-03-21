@@ -43,6 +43,8 @@
 
 [[실습2-1 유니코드 식별자|Ex02_OOP2018_UnicodeID]]
 
+[[실습2-2 Call by Value and Referende|Ex02_OOP2018_CallByVoR]]
+
 실습 1 자바 기초
 
 #### 실습 1 - JDK 사용
