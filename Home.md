@@ -37,6 +37,8 @@
 [강의 3 - 반복문과 배열 그리고 예외 처리](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/3장.pdf)
 
 
+
+
 --------------------
 
 실습 2 자바 기본 프로그래밍
@@ -46,6 +48,8 @@
 [[실습2-2 Call by Value and Referende|Ex02_OOP2018_CallByVoR]]
 
 [[실습2-3 Scanner 연습|Ex02_OOP2018_ScannerTest]]
+
+[[실습2-4 Scanner 연습(BMI 계산기)|Ex02_OOP2018_ScannerBMI]]
 
 실습 1 자바 기초
 
