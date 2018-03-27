@@ -36,6 +36,8 @@
 
 [강의 3 - 반복문과 배열 그리고 예외 처리](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/3장.pdf)
 
+[강의 4 - 클래스와 객체](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/4장.pdf)
+
 
 
 
