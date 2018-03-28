@@ -49,6 +49,13 @@
 
 
 --------------------
+실습 3 반복문
+
+> [[실습 3-1 반복문 연습|Ex03_OOP2018_ForAndWhile]]
+
+> [[실습 3-2 배열과 for-each|Ex03_OOP2018_ForEach]]
+
+> [[실습 3-3 중첩 for|Ex03_OOP2018_MultiFor]]
 
 실습 2 자바 기본 프로그래밍
 
@@ -60,9 +67,7 @@
 
 [[실습2-4 Scanner 연습(BMI 계산기)|Ex02_OOP2018_ScannerBMI]]
 
-[[실습 2-5 반복문 연습|Ex03_OOP2018_ForAndWhile]]
 
-> [[실습 2-5 배열과 for-each|Ex03_OOP2018_ForEach]]
 
 실습 1 자바 기초
 
