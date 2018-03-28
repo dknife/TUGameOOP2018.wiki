@@ -57,6 +57,9 @@
 
 [[실습2-4 Scanner 연습(BMI 계산기)|Ex02_OOP2018_ScannerBMI]]
 
+[[실습 2-5 반복문 연습|Ex03_OOP2018_ForAndWhile]]
+
+
 실습 1 자바 기초
 
 #### 실습 1 - JDK 사용
