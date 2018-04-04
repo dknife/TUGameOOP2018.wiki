@@ -62,6 +62,7 @@
 
 > [[실습 4-5 프로그램 인자|Ex04_OOP2018_Arguments]]
 
+> [[실습 4-6 비정방형 배열|Ex04_OOP2018_IrregularArray]]
 
 
 실습 3 반복문
