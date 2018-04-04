@@ -52,7 +52,11 @@
 
 실습 4 배열
 
-> [[실습 4-1 배열 기초|Ex04_OOP2018_ArrayBasics]]
+> [[실습 4-1 배열 기초1|Ex04_OOP2018_ArrayBasics]]
+
+> [[실습 4-2 배열 기초2|Ex04_OOP2018_ArrayBasics2]]
+
+
 
 실습 3 반복문
 
