@@ -54,6 +54,8 @@
 
 > [[실습 5-1 클래스의 기초|Ex05_OOP2018_ClassBasics]]
 
+> [[실습 5-2 클래스의 기초2|Ex05_OOP2018_ClassBasics2]]
+
 
 실습 4 배열
 
