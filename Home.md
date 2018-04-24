@@ -45,6 +45,8 @@
 
 [강의 4 - 클래스와 객체](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/4장.pdf)
 
+[강의 5 - 클래스 상속](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/5장.pdf)
+
 
 
 
