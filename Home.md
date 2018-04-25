@@ -62,6 +62,7 @@
 
 > [[실습 6-4 계산기 클래스의 멤버를 Static으로|Ex06_OOP2018_CalculatorStatic]]
 
+> [[실습 6-5 Static 이해|Ex06_OOP2018_Static]]
 
 실습 5 클래스
 
