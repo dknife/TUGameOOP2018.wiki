@@ -58,6 +58,8 @@
 
 > [[실습 6-2 클래스 분할 코딩|Ex06_OOP2018_ClassSCoding]]
 
+> [[실습 6-3 계산기 클래스의 멤버를 Static으로 만들지 않은 경우|Ex06_OOP2018_Calculator]]
+
 실습 5 클래스
 
 > [[실습 5-1 클래스의 기초|Ex05_OOP2018_ClassBasics]]
