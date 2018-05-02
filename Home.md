@@ -61,6 +61,7 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 7-2 상속과 생성자 호출|Ex07_OOP2018_InheritaneConstructor]]
 
+> [[실습 7-3 업캐스팅과 다운캐스팅|Ex07_OOP2018_InheritanceUpDownCasting]]
 
 실습 6 클래스 
 
