@@ -50,7 +50,7 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 [강의 5 - 클래스 상속](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/5장.pdf)
 
-
+[강의 6 - 패키지 개념](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/6장.pdf)
 
 
 --------------------
