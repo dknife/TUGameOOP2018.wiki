@@ -63,6 +63,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 7-3 업캐스팅과 다운캐스팅|Ex07_OOP2018_InheritanceUpDownCasting]]
 
+> [[실습 7-4 추상 클래스|Ex07_OOP2018_InheritanceAbstractClass]]
+
 실습 6 클래스 
 
 > [[실습 6-1 클래스 기본 구조와 생성 재설명|Ex06_OOP2018_ClassBasic2]]
