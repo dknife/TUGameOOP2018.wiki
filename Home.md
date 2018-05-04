@@ -65,6 +65,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 8-1 인터페이스 구현|Ex08_OOP2018_Interfaces]]
 
+> [[실습 8-2 인터페이스 구현 2|Ex08_OOP2018_InterfacesImplemented]]
+
 실습 7 클래스 상속
 
 > [[실습 7-1 상속과 Overriding|Ex07_OOP2018_InheritanceBasics]]
