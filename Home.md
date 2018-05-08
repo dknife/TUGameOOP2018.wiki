@@ -56,7 +56,9 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 [강의 8 - 입출력 스트림과 파일 스트림](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/8장.pdf)
 
-[강의 8 - 자바 GUI 기초](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/9장.pdf)
+[강의 9 - 자바 GUI 기초](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/9장.pdf)
+
+[강의 10 - 자바 이벤트 처리](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/10장.pdf)
 
 
 --------------------
