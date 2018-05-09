@@ -67,6 +67,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 9-1 벡터 클래스|Ex08_OOP2018_GenericVectors]]
 
+> [[실습 9-2 HashMap 클래스|Ex08_OOP2018_GenericHashMap]]
+
 실습 8 인터페이스의 구현
 
 > [[실습 8-1 인터페이스 구현|Ex08_OOP2018_Interfaces]]
