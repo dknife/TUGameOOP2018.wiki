@@ -67,6 +67,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 10-1 스윙 기초|Ex08_OOP2018_SwingBasics]]
 
+> [[실습 10-2 layout manager|Ex08_OOP2018_layoutmanager]]
+
 실습 9. 제너릭 컬렉션 구현
 
 > [[실습 9-1 벡터 클래스|Ex08_OOP2018_GenericVectors]]
