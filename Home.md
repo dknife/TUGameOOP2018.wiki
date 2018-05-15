@@ -60,6 +60,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 [강의 10 - 자바 이벤트 처리](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/10장.pdf)
 
+[강의 11 - 기본 컴포넌트](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/11장.pdf)
+
 
 --------------------
 
