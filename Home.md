@@ -69,6 +69,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 13-1 키 리스너|Ex13_OOP2018_KEYListener]]
 
+> [[실습 13-2 마우스를 이용한 포거스 변경|Ex13_OOP2018_KEYListener2]]
+
 실습 12. Mouse Listener
 
 > [[실습 12-1 마우스 리스너|Ex12_OOP2018_mouseListener]]
