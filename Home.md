@@ -76,6 +76,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 14-3 이미지 버튼|Ex14_OOP2018_imageButton]]
 
+> [[실습 14-4 체크 박스|Ex14_OOP2018_checkBoxes]]
+
 실습 13. Key Listener
 
 > [[실습 13-1 키 리스너|Ex13_OOP2018_KEYListener]]
