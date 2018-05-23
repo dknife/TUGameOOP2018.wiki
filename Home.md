@@ -80,6 +80,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 14-5 체크 박스와 ItemListener|Ex14_OOP2018_checkBoxesItemListener]]
 
+> [[실습 14-5 체크 박스와 ItemListener2|Ex14_OOP2018_checkBoxesItemListener2]]
+
 
 
 실습 13. Key Listener
