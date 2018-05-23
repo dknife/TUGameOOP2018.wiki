@@ -4,9 +4,9 @@ import java.awt.event.*;
 import javax.swing.*;
 import javax.swing.event.*;
 
-public class Labels extends JFrame {
+public class imgButtonEx extends JFrame {
 	
-	Labels() {
+	imgButtonEx() {
 		setTitle("labes");
 		setSize(300, 500);
 		setDefaultCloseOperation(EXIT_ON_CLOSE);
@@ -28,7 +28,7 @@ public class Labels extends JFrame {
 	}
 	
 	public static void main(String[] argv) {
-		new Labels();
+		new imgButtonEx();
 	}
 
 }
