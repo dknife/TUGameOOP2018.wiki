@@ -93,6 +93,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 15-2 Runnable 인터페이스로 구현한 스레드 (윈도)|Ex15_OOP2018_ThreadWRunnable]]
 
+> [[실습 15-3 Runnable Label|Ex15_OOP2018_Runnablelabel]]
+
 
 실습 14. 컴포넌트 활용
 
