@@ -1,4 +1,4 @@
-#### TimerThreadTest
+#### TimerThreadTest.java
 ``` java
 
 public class ThreadTest {
@@ -11,7 +11,7 @@ public class ThreadTest {
 }
 ```
 
-#### TimerThread
+#### TimerThread.java
 ``` java
 import java.lang.*;
 
