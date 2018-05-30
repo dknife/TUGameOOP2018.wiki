@@ -95,6 +95,8 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 15-3 Runnable Label|Ex15_OOP2018_Runnablelabel]]
 
+> [[실습 15-4 Thread 상태 출력|Ex15_OOP2018_ThreadState]]
+
 
 실습 14. 컴포넌트 활용
 
