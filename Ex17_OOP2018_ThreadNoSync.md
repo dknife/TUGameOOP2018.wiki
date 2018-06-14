@@ -29,9 +29,10 @@ public class ThreadSyncTest {
 		}
 		void add() {
 			int n = board.get();
-						
+			System.out.println(name + "got " + n);			
 			n = n+1;			
 			board.set(n);			
+			System.out.println(name + "set " + n);
 		}
 		
 		public void run() {
