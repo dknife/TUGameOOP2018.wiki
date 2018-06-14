@@ -28,11 +28,9 @@ public class ThreadSyncTest {
 			this.board = b;
 		}
 		void add() {
-			int n = board.get();
-			System.out.print(name +" got: "); board.print();			
+			int n = board.get();						
 			n = n+1;			
-			board.set(n);
-			System.out.print(name +" set: "); board.print();
+			board.set(n);			
 		}
 		
 		public void run() {
@@ -40,7 +38,7 @@ public class ThreadSyncTest {
 				try {
 					this.add();
 					Thread.sleep(0);
-					
+					board.print();
 				}
 				catch(InterruptedException e) {
 					return;
