@@ -92,7 +92,7 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 [강의 13 - 스레드](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/13장.pdf)
 
-[강의 14 - 고급 스윙 객체](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/13%EC%9E%A5.pdf)
+[강의 14 - 고급 스윙 객체](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/14%EC%9E%A5.pdf)
 
 --------------------
 
