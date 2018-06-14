@@ -93,6 +93,10 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 [강의 13 - 스레드](https://github.com/dknife/TUGameOOP2018/raw/master/LectureNotes/13장.pdf)
 
 --------------------
+실습 17. 동기화
+
+> [[실습 17-1 동기화|Ex17_OOP2018_ThreadFinish]]
+
 
 실습 16. 스레드 종료 연습
 
