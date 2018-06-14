@@ -28,7 +28,8 @@ public class ThreadSyncTest {
 			this.board = b;
 		}
 		void add() {
-			int n = board.get();						
+			int n = board.get();
+						
 			n = n+1;			
 			board.set(n);			
 		}
