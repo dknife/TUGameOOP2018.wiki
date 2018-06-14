@@ -97,7 +97,7 @@ Java가 다중상속을 금지한 이유와 다중상속을 지원하는 언어�
 
 > [[실습 17-1 동기화가 되지 않은 예|Ex17_OOP2018_ThreadNoSync]]
 
-> [[실습 17-2 Synchronized를 이용한 동기화가|Ex17_OOP2018_ThreadSync]]
+> [[실습 17-2 Synchronized를 이용한 동기화|Ex17_OOP2018_ThreadSync]]
 
 
 실습 16. 스레드 종료 연습
