@@ -13,7 +13,19 @@ public class ThreadFlagTest extends JFrame {
 		setDefaultCloseOperation(EXIT_ON_CLOSE);		
 		setVisible(true);
 		Container c = getContentPane();
+		
 		myThread th = new myThread(c);
+		
+		c.addMouseListener(
+				new MouseAdapter() {
+					@Override
+					public void mousePressed(MouseEvent e) {
+						th.interrupt();
+					}
+				}
+		);
+		
+		
 		th.start();
 	}
 	
